@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SAADAXA for investors</title>
+<meta name="claude:search" content="Investor website for SAADAXA, an offline disaster-rescue drone system. Shows the problem, how the system works, proof so far, market, unit economics, a three-year plan, rivals, operations and the funding ask. Includes a deal calculator and a glossary of Shark Tank style finance terms. Navy, orange and pale green, with an illustrated search map.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eeea,#0f1830);--ink:light-dark(#14213d,#eef3f0);--soft:light-dark(#4a566e,#b4c0d3);--card:light-dark(#fbfcfa,#1b2849);--hot:light-dark(#c93a0c,#ff8a5c);--line:light-dark(#b9c5bf,#3a4a72);--fill:light-dark(#14213d,#8fa3d0);--teal:light-dark(#1b7f68,#4fc3a5);--tint:light-dark(#f8d9cc,#55301f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1,h2{font-stretch:118%;font-weight:800;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,48px);max-width:19em}
+h3{font-size:21px;line-height:1.2;font-weight:750}
+.band{padding:clamp(48px,7vw,92px) max(5vw,16px)}
+.in{max-width:1200px;margin:auto;display:grid;gap:30px}
+.lead{max-width:62ch;font-size:19px}
+.note{font-size:14px;color:var(--soft);max-width:85ch}
+.card{background:var(--card);border-radius:12px;padding:24px;display:grid;gap:10px;align-content:start}
+.g2,.g3,.g4{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--w)),1fr))}.g2{--w:380px}.g3{--w:270px}.g4{--w:210px}
+.big{font-size:clamp(34px,4vw,46px);font-weight:800;line-height:1.05;font-stretch:112%}
+.hot{color:var(--hot)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:#14213d;color:#f4f7f5;padding:0 max(5vw,16px);display:flex;gap:26px;align-items:center;overflow-x:auto;white-space:nowrap}
+nav a{text-decoration:none;font-size:15px;line-height:56px;flex:none}nav b{font-stretch:120%;font-size:18px}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{background:#14213d;color:#f4f7f5;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+.hero>div{padding:clamp(40px,7vw,96px) clamp(20px,4vw,56px) clamp(40px,6vw,80px) max(5vw,16px);display:grid;gap:24px;align-content:center}
+.hero h1{font-size:clamp(36px,5vw,64px)}.hero p{font-size:19px;color:#ccd6e3;max-width:34em}
+.hero svg{width:100%;height:100%;min-height:320px;display:block}
+.btns{display:flex;flex-wrap:wrap;gap:12px}.btns a{padding:13px 22px;border-radius:8px;font-weight:700;text-decoration:none;background:#ff6a33;color:#14213d}.btns a+a{background:none;color:#fff;box-shadow:inset 0 0 0 2px #7f90b5}
+#path{stroke-dasharray:22 16;animation:fly 2.4s linear infinite}@keyframes fly{to{stroke-dashoffset:-76}}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.hero svg{height:340px}}
+</style>
+<nav aria-label="Sections"><a href="#top"><b>SAADAXA</b></a><a href="#how">How it works</a><a href="#proof">Proof</a><a href="#market">Market</a><a href="#money">Money</a><a href="#moat">Rivals</a><a href="#ops">Operations</a><a href="#ask">The ask</a><a href="#terms">Terms</a></nav>
+<header class="hero" id="top">
+<div>
+<h1>Find survivors when GPS and networks are down</h1>
+<p>SAADAXA is an offline drone, field server and phone app for disaster rescue teams. It is designed to put every survivor on a map, even with no signal.</p>
+<div class="btns"><a href="#ask">See the ask: ₹50 lakh for 10%</a><a href="#proof">See what works today</a></div>
+</div>
+<svg viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Search map: a six-arm drone flies parallel strips over a flooded area and drops three survivor pins">
+<rect width="1000" height="800" fill="#1c2c50"/>
+<path d="M0 160H1000M0 320H1000M0 480H1000M0 640H1000M160 0V800M320 0V800M480 0V800M640 0V800M800 0V800M960 0V800" stroke="#2b3d66" stroke-width="2"/>
+<g fill="#40527c"><path d="M130 160h120v80h-120zM290 145h80v100h-80zM610 180h150v75h-150zM800 155h90v110h-90zM150 370h90v80h-90zM400 350h140v75h-140zM690 375h110v80h-110z"/></g>
+<path d="M0 640C220 580 330 720 560 660S860 540 1000 600V800H0Z" fill="#24507a"/><path d="M0 720C240 670 380 790 600 740S880 640 1000 690V800H0Z" fill="#2f6594"/>
+<path id="path" d="M100 90H900V200H100V310H900V420H100V530H590" fill="none" stroke="#f4f7f5" stroke-width="6"/>
+<g fill="#ff6a33"><path id="pin" d="M330 200c-36-48-46-64-46-87a46 46 0 0 1 92 0c0 23-10 39-46 87z"/><use href="#pin" x="430" y="110"/><use href="#pin" x="-110" y="330"/></g>
+<g fill="#fff"><circle cx="330" cy="112" r="16"/><circle cx="760" cy="222" r="16"/><circle cx="220" cy="442" r="16"/></g>
+<path d="M600 540L490 730H710Z" fill="#ff6a33" opacity=".28"/>
+<path d="M510 530H690M555 452L645 608M645 452L555 608" stroke="#0c1530" stroke-width="14" stroke-linecap="round"/>
+<g fill="#dfe7ef" stroke="#0c1530" stroke-width="5"><circle cx="510" cy="530" r="34"/><circle cx="690" cy="530" r="34"/><circle cx="555" cy="452" r="34"/><circle cx="645" cy="452" r="34"/><circle cx="555" cy="608" r="34"/><circle cx="645" cy="608" r="34"/></g><circle cx="600" cy="530" r="40" fill="#d9400f" stroke="#0c1530" stroke-width="6"/>
+</svg>
+</header>
+
+<main>
+<section class="band"><div class="in">
+<h2>Disasters cut the links that rescue drones need</h2>
+<div class="g3">
+<div><h3 class="hot">GPS drops out</h3><p>Collapsed buildings, deep valleys and jamming block the signal. The drone no longer knows where it is.</p></div>
+<div><h3 class="hot">Mobile networks fail</h3><p>Towers lose power or get overloaded. Video and survivor locations never reach the team.</p></div>
+<div><h3 class="hot">Cloud AI stops</h3><p>Detection that runs on a remote server goes blind as soon as the internet is gone.</p></div>
+</div></div></section>
+
+<style>#how{background:#14213d;color:#f4f7f5}#how .in{gap:36px}.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.flow div{background:#22335e;border-radius:12px;padding:24px;display:grid;gap:8px;align-content:start}.sw{display:flex;flex-wrap:wrap;gap:10px}.sw button{font:700 16px Archivo,Arial,sans-serif;min-height:46px;padding:0 20px;border-radius:8px;border:2px solid #7f90b5;background:none;color:#fff;cursor:pointer}.sw button[aria-pressed=false]{background:#ff6a33;border-color:#ff6a33;color:#14213d}#state{background:#f4f7f5;color:#14213d;border-radius:12px;padding:24px;display:grid;gap:8px;min-height:150px}#state h3{font-size:24px}@media(max-width:700px){.flow{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band" id="how"><div class="in">
+<h2>One offline system finds, pins and reports survivors</h2>
+<div class="flow"><div><h3>Drone</h3><p>Colour, depth and thermal cameras. The AI runs on board.</p></div><div><h3>Field server</h3><p>A small computer that merges repeat sightings and stores every pin.</p></div><div><h3>Rescuer’s app</h3><p>A live map with pins, drone status and two-way voice over Wi-Fi.</p></div></div>
+<div class="in" style="margin:0;gap:14px"><h3>Switch a link off and see what the design does</h3>
+<div class="sw"><button id="gps" aria-pressed="true">GPS on</button><button id="wifi" aria-pressed="true">Wi-Fi on</button></div>
+<div id="state" aria-live="polite"><h3>Everything is connected</h3><p>The drone uses GPS. Video, voice and survivor pins all travel over Wi-Fi.</p></div></div>
+</div></section>
+
+<style>.pf{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;align-items:start}.pf video{width:100%;border-radius:12px;display:block;background:#777}.st{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;padding:15px 0;border-bottom:1px solid var(--line);align-items:center}.st b{background:light-dark(#cfe6dc,#1d5445);border-radius:6px;padding:5px 11px;font-size:15px}.st.s b{background:light-dark(#f3e3b5,#5c4a14)}.st.n b{background:var(--tint)}@media(max-width:760px){.pf{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band" id="proof"><div class="in">
+<h2>The parts work, and full flight testing comes next</h2>
+<div class="pf">
+<figure><video src="flight.mp4" autoplay muted loop playsinline controls aria-label="Four-arm test drone taking off and hovering indoors on safety ropes"></video><figcaption class="note" style="margin-top:10px">Our flight-test drone hovering indoors on safety ropes. The product design has six arms.</figcaption></figure>
+<div>
+<div class="st"><p>Thermal person detection: 0.914 mAP@50 on a public drone dataset</p><b>Tested on data</b></div>
+<div class="st"><p>Survivor pin and LoRa message</p><b>Bench-tested</b></div>
+<div class="st s"><p>Navigation without GPS: error of 1.2 to 1.6% of distance flown</p><b>Simulated</b></div>
+<div class="st n"><p>Outdoor flight with everything on board</p><b>Next step</b></div>
+<h3 style="margin:28px 0 8px">Recognition so far</h3>
+<p>1st place, National-Level Ideathon 2026. Winner, State-Level Ideathon. 3rd prize, DRaaS Disaster Response Hackathon. 2nd place, Wireless Communication Hackathon. Best paper presentation, NCAIMLBT 2026. Showcased at Bengaluru Tech Summit 2025.</p>
+</div></div>
+<p>Explore more: <a href="https://sih26-xi.vercel.app/">project site</a>, <a href="https://saadaxa-twin.vercel.app/">digital twin</a>, <a href="https://thermalsaadaxa.vercel.app/">thermal research</a>, <a href="https://saadaxarootcauseanalysis.vercel.app/">risk analysis</a>.</p>
+</div></section>
+
+<style>#market{background:var(--card)}.bar{display:grid;gap:6px}.bar i{display:block;height:44px;border-radius:4px}</style>
+<section class="band" id="market"><div class="in">
+<h2>The first buyers have budgets and already buy drones</h2>
+<div class="g2" style="gap:40px">
+<div class="in" style="margin:0;gap:20px">
+<div class="bar"><p><b>₹46.8 crore</b> total: about 780 districts, 1 kit each</p><i style="width:100%;background:var(--fill)"></i></div>
+<div class="bar"><p><b>₹9.4 crore</b> reachable: 36 states and UTs plus 16 NDRF battalions, 3 kits each</p><i style="width:20%;background:var(--teal)"></i></div>
+<div class="bar"><p><b>₹3.9 crore</b> our 3-year target: 65 kits</p><i style="width:8.3%;background:var(--hot)"></i></div>
+<p class="note">Our estimate: kits × ₹6 lakh, one-time sales. District and battalion counts are approximate. Support contracts and business customers are extra.</p>
+</div>
+<div class="in" style="margin:0;gap:20px">
+<div><h3>The money is allocated</h3><p>The 16th Finance Commission recommended ₹2.04 lakh crore for state disaster funds, 2026 to 2031. Drones are only a small part. (<a href="https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31">PRS</a>)</p></div>
+<div><h3>Rescue teams are buying</h3><p>In 2026 the NDRF put out a GeM bid for 17 drones. (<a href="https://ndrf.gov.in/tender">NDRF tenders</a>)</p></div>
+<div><h3>Our channels, in order</h3><p><b>Government (B2G)</b> through GeM first. Then <b>business (B2B)</b>: mines, dams and power lines. D2C, general trade and modern trade do not suit this product.</p></div>
+</div></div></div></section>
+
+<style>.wf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;height:300px}.wf div{position:relative;border-bottom:2px solid var(--line)}.wf i{position:absolute;left:0;right:0;border-radius:4px 4px 0 0;background:var(--fill)}.wf b{position:absolute;left:0}.wl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;font-size:15px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:11px 8px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}thead th{background:#14213d;color:#fff}.key td{background:var(--tint);font-weight:750}@media(max-width:600px){table{font-size:13.5px}th,td{padding:9px 5px}}</style>
+<section class="band" id="money"><div class="in">
+<h2>Each ₹6 lakh kit leaves ₹2.8 lakh after variable costs</h2>
+<p class="note" style="font-size:16px"><b>These are planning assumptions, not sales.</b> SAADAXA has no revenue yet.</p>
+<div class="g2">
+<div class="card"><h3>One kit, in ₹ lakh</h3><div class="wf" id="wf"></div><div class="wl"><span>Price</span><span>COGS</span><span>Selling</span><span>Left over</span></div><p><b>Gross margin 57%.</b> Contribution margin 47%.</p></div>
+<div class="g2" style="--w:200px">
+<div class="card"><p class="big">₹3 L</p><p>CAC: cost to win one agency</p></div>
+<div class="card"><p class="big">₹16 L</p><p>LTV: earned from it in 5 years</p></div>
+<div class="card"><p class="big hot">5.3×</p><p>LTV divided by CAC</p></div>
+<div class="card"><p class="big">₹0.9 L</p><p>Yearly support contract per kit</p></div>
+</div></div>
+<h3 style="font-size:28px;margin-top:18px">The plan turns EBITDA positive in year 3</h3>
+<table><thead><tr><th>₹ lakh</th><th>Year 1</th><th>Year 2</th><th>Year 3</th></tr></thead><tbody id="pl"></tbody></table>
+<div class="g4"><div><p class="big">₹2.8 L</p><p>burn a month in year 1</p></div><div><p class="big">18 months</p><p>runway with zero sales</p></div><div><p class="big">₹53 L</p><p>ARR once all 65 kits are on support</p></div><div><p class="big">₹20 L</p><p>working capital loan in year 2, because government pays slowly</p></div></div>
+<p class="note">COGS: ₹1.5 lakh parts (patent estimate) plus ₹1.1 lakh for spares, ground unit, assembly and warranty. LTV: 3 kits × ₹2.8 lakh, plus 4 years of support at 70% margin. For comparison, ideaForge <a href="https://www.aviation-defence-universe.com/ideaforge-reports-its-strongest-quarterly-performance-in-q4-with-inr-141-cr-revenue-and-inr-60-cr-pat-with-the-highest-ever-annual-order-bookings-of-inr-530-cr-in-fy26-signalling-a-strong-fy27-outl/">reported</a> a 58% gross margin in FY26. Net profit is after depreciation and loan interest; earlier losses offset year 3 tax.</p>
+</div></section>
+
+<style>#moat{background:var(--card)}#moat table td,#moat table th{text-align:left;vertical-align:top}#moat td:last-child{background:var(--tint)}@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{border:0;font-size:16px}.stack td[data-l]::before{content:attr(data-l) ": ";font-weight:750}.stack td:first-child{font-size:19px}}</style>
+<section class="band" id="moat"><div class="in">
+<h2>Rivals fly longer, so we compete on offline rescue</h2>
+<table class="stack"><thead><tr><th></th><th>DJI Matrice 30T</th><th>Netra (DRDO, ideaForge)</th><th>SAADAXA (target)</th></tr></thead><tbody>
+<tr><td><b>Price in India</b></td><td data-l="DJI">₹8 to 9.4 lakh, dealer listings</td><td data-l="Netra">₹15 to 20 lakh, reported base price</td><td data-l="SAADAXA">₹6 lakh with server and app</td></tr>
+<tr><td><b>Flight time</b></td><td data-l="DJI">41 min</td><td data-l="Netra">Depends on version</td><td data-l="SAADAXA">29 min, calculated</td></tr>
+<tr><td><b>Status</b></td><td data-l="DJI">Import barred since 2022, with some exceptions</td><td data-l="Netra">In service</td><td data-l="SAADAXA">Partial prototype</td></tr></tbody></table>
+<div class="g2"><div><h3 class="hot">Our moat</h3><p>Patent application 202641122095, with 10 claims, filed October 2026 and not yet granted. The design covers GPS loss and network loss together, and every pilot adds rescue data that improves detection.</p></div><div><h3>Commoditisation risk</h3><p>Motors, frames and cameras are easy to copy, and their prices fall. Our value is the navigation software, the radio link and the rescue workflow on top.</p></div></div>
+<p class="note">Sources: <a href="https://mavdrones.com/product/matrice-30t">mavdrones.com</a>, <a href="https://www.xboom.in/shop/brands/dji/dji-drone/dji-matrice-m30t-enterprise-drone">xboom.in</a>, <a href="https://www.nishithdesai.com/default.aspx?id=5320">import rules summary</a>, <a href="https://en.wikipedia.org/wiki/DRDO_Netra">Netra</a> (older price).</p>
+</div></section>
+
+<section class="band" id="ops"><div class="in">
+<h2>Building to order keeps cash out of dead stock</h2>
+<div class="g4"><div class="card"><p class="big">30 days</p><p>Lead time, order to delivery</p></div><div class="card"><p class="big">72 hours</p><p>Turnaround time to swap a faulty kit</p></div><div class="card"><p class="big">6 a year</p><p>Inventory turns</p></div><div class="card"><p class="big">90%</p><p>Repeat rate on support contracts</p></div></div>
+<div class="g2"><div><h3>What we buy, what we own</h3><p>We buy the frame, motors, flight controller and cameras. We own the navigation and rescue software, the antenna, and assembly and testing. This is not white-labelling, and vertical integration grows step by step, starting with our own circuit board.</p></div><div><h3>How we win customers</h3><p>Free pilots with 3 rescue teams in year 1. GeM listing and tenders after certification. Performance marketing only for business leads from year 2, with a ROAS target of 4×.</p></div></div>
+<p class="note">All figures in this section are targets.</p>
+</div></section>
+
+<style>#ask{background:#14213d;color:#f4f7f5}#ask .note{color:#b4c0d3}.use{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4em;gap:10px 14px;align-items:center}.use i{display:block;height:28px;background:#ff6a33;border-radius:3px}.calc{background:#f4f7f5;color:#14213d;border-radius:12px;padding:26px;display:grid;gap:16px;color-scheme:light}.calc label{display:grid;gap:4px;font-weight:700}.calc output{font-weight:800}.calc input{width:100%;height:44px;accent-color:#d9400f}.res{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:2px solid #c5cfca;padding-top:16px}.res b{display:block;font-size:26px;line-height:1.15}</style>
+<section class="band" id="ask"><div class="in">
+<h2>We are asking for ₹50 lakh for 10%</h2>
+<div class="g2" style="gap:32px">
+<div class="in" style="margin:0;gap:22px"><h3>Where the money goes</h3><div class="use" id="use"></div>
+<div><h3>The deal</h3><p>₹4.5 crore pre-money, ₹5 crore post-money. After the deal: founders and inventors 80%, investor 10%, ESOP pool 10% for early hires. No RSUs yet. All shares are new, so there is no secondary sale.</p></div>
+<div><h3>Other structures we would discuss</h3><p>A convertible note, or 5% equity plus a 3% royalty until ₹75 lakh is repaid.</p></div></div>
+<div class="calc"><h3>Try your own offer</h3>
+<label for="amt"><span>Investment: <output id="amtv"></output></span><input type="range" id="amt" min="10" max="200" step="5" value="50"></label>
+<label for="eq"><span>Equity: <output id="eqv"></output></span><input type="range" id="eq" min="1" max="40" step="1" value="10"></label>
+<div class="res"><div>Post-money<b id="post"></b></div><div>Pre-money<b id="pre"></b></div><div>Runway at ₹2.8 L a month<b id="run"></b></div><div>Compared with our ask<b id="cmp"></b></div></div></div>
+</div>
+<div class="g3"><div><h3>After a handshake</h3><p>Term sheet, then due diligence. First we form the company and move the patent rights into it.</p></div><div><h3>By month 18</h3><p>Full outdoor flight, 3 pilots finished, drone certification and the first paid orders.</p></div><div><h3>Exit strategy</h3><p>Acquisition by a drone or defence company, or a buyout in a later round. An IPO is a long-term option.</p></div></div>
+<p class="note">Proposed terms and targets, open to negotiation. This page is not an offer of securities.</p>
+</div></section>
+
+<style>#q{font:16px Archivo,Arial,sans-serif;height:48px;width:min(100%,420px);padding:0 14px;border:2px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px 32px}dl div{border-top:2px solid var(--line);padding-top:10px}dt{font-weight:750}footer{background:#14213d;color:#d5dde8;padding:36px max(5vw,16px)}footer p{max-width:1200px;margin:auto}</style>
+<section class="band" id="terms"><div class="in">
+<h2>Every pitch term, and our answer</h2>
+<label for="q" class="lead">Search a term<br><input id="q" type="search" placeholder="Try royalty or CAC"></label>
+<dl id="gl"></dl><p id="none" hidden>No term matches that search.</p>
+</div></section>
+</main>
+<footer><p><b>SAADAXA.</b> Shreya Upadhyay, Gouri Vast, Archisman Rana, Sankarshan V Sastry. Cambridge Institute of Technology, Bengaluru.</p></footer>
+<script>
+{
+const $=i=>document.getElementById(i),f=n=>n.toLocaleString('en-IN',{maximumFractionDigits:1});
+const S={'11':['Everything is connected','The drone uses GPS. Video, voice and survivor pins all travel over Wi-Fi.'],'01':['GPS lost: it navigates by camera','It keeps the last good GPS point, tracks its movement by camera and turns that back into latitude and longitude. Error grows with distance and resets when GPS returns.'],'10':['Wi-Fi lost: coordinates still get through','Video and voice stop. Survivor coordinates and drone status switch to LoRa, a slow but long-range radio.'],'00':['Both lost: pins still reach the team','The drone navigates by camera and sends coordinates over LoRa. If LoRa also goes silent for 60 seconds, it returns to launch.']};
+const on={gps:1,wifi:1},nm={gps:'GPS',wifi:'Wi-Fi'};
+for(const k in on)$(k).onclick=()=>{on[k]^=1;$(k).ariaPressed=String(!!on[k]);$(k).textContent=nm[k]+(on[k]?' on':' off');const s=S[''+on.gps+on.wifi];$('state').innerHTML=`<h3>${s[0]}</h3><p>${s[1]}</p>`};
+$('wf').innerHTML=[[6,0],[2.6,3.4],[.6,2.8],[2.8,0]].map(([v,b],i)=>`<div><b style="bottom:${(v+b)/6*86+1}%">${v.toFixed(1)}</b><i style="bottom:${b/6*86}%;height:${v/6*86}%;${i==3?'background:var(--hot)':i?'opacity:.55':''}"></i></div>`).join('');
+$('pl').innerHTML=[['Kits sold','0','15','50'],['GMV, kits at list price','0','99.0','330.0'],['Net revenue, with support','0','90.0','312.2'],['Gross profit, after COGS','0','51.0','178.5'],['Selling costs','0','−9.0','−30.0'],['OPEX','−33.6','−55.0','−120.0'],['EBITDA','−33.6','−13.0','+28.5'],['Net profit','−34.6','−15.0','+22.1']].map(r=>`<tr${r[0]=='EBITDA'?' class="key"':''}>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+$('use').innerHTML=[['Prototypes and pilots',15],['Team',13],['Testing, certification',12],['Sales and demos',5],['Patent, AI licences',5]].map(([n,v])=>`<span>${n}</span><i style="width:${v/15*100}%"></i><b>₹${v} L</b>`).join('');
+const money=l=>l>=100?`₹${f(l/100)} crore`:`₹${f(l)} lakh`;
+const calc=()=>{const a=+$('amt').value,e=+$('eq').value,p=a/e*100;$('amtv').textContent=money(a);$('eqv').textContent=e+'%';$('post').textContent=money(p);$('pre').textContent=money(p-a);$('run').textContent=Math.round(a/2.8)+' months';const d=Math.round((p/500-1)*100);$('cmp').textContent=d?`${Math.abs(d)}% ${d>0?'higher':'lower'}`:'Same value'};
+$('amt').oninput=$('eq').oninput=calc;calc();
+const G=[['Equity','Ownership given for funding. We offer 10%.'],['Pre-money and post-money','Company value before and after the investment. ₹4.5 crore and ₹5 crore.'],['Debt','Money lent and repaid. We plan a ₹20 lakh working capital loan in year 2.'],['Convertible note','A loan that turns into equity later. We are open to it.'],['Royalty','A cut of sales paid to the investor. Our option is 3% until ₹75 lakh is repaid.'],['ESOPs and RSUs','Share options or shares for staff. We plan a 10% ESOP pool and no RSUs yet.'],['Secondary sale','Existing owners sell their own shares. We have none.'],['Due diligence','Checking the claims after a handshake. Expect patent ownership and test data to come first.'],['Term sheet','The written summary of the deal, signed before the final contract.'],['Exit strategy','How the investor cashes out. Most likely an acquisition.'],['GMV and net revenue','Order value at list price, and what we actually keep. Year 2: ₹99 lakh and ₹90 lakh.'],['ARR and run rate','Yearly recurring income, and a yearly pace based on recent sales. ARR target: ₹53 lakh.'],['COGS','Direct cost to make one kit. ₹2.6 lakh.'],['OPEX','Cost of running the company. ₹33.6 lakh in year 1.'],['Gross margin','Share of the price left after COGS. 57%.'],['Contribution margin','Share left after all costs that rise with each sale. 47%.'],['EBITDA','Operating profit before interest, tax, depreciation and amortisation. Positive in year 3.'],['Net profit','What is left after everything. ₹22.1 lakh in year 3.'],['Burn rate','Cash spent each month. ₹2.8 lakh in year 1.'],['Runway','Months until the cash runs out. 18 months.'],['Working capital','Cash tied up between paying suppliers and being paid by customers.'],['CAC','Cost to win one customer. ₹3 lakh per agency.'],['LTV','What one customer earns us over time. ₹16 lakh in 5 years.'],['ROAS','Sales earned per rupee of ads. Target 4×, business leads only.'],['Performance marketing','Paid ads tied to measurable results. None in year 1.'],['Unit economics','Whether one sale makes money by itself. ₹2.8 lakh per kit.'],['Repeat rate and retention','How many customers stay. Target 90% support renewal.'],['D2C and B2B','Selling to consumers or to businesses. We sell B2B after government.'],['General trade and modern trade','Local shops and retail chains. Not suitable for a rescue drone.'],['Lead time','Order to delivery. Target 30 days.'],['Turnaround time','Time to fix a problem. Target 72 hours for a swap.'],['Dead stock','Goods that do not sell. Low risk, because we build to order.'],['Inventory turns','How often stock is used up in a year. Target 6.'],['Moat','What stops copying. Patent application, software and rescue data.'],['Commoditisation','When a product becomes a price war. True for drone hardware, so we do not compete there.'],['White-labelling','Rebranding a finished product. We do not do this.'],['Vertical integration','Making more of the product yourself. We start with our own circuit board.']];
+const gl=()=>{const q=$('q').value.trim().toLowerCase(),r=G.filter(g=>g.join(' ').toLowerCase().includes(q));$('gl').innerHTML=r.map(([t,d])=>`<div><dt>${t}</dt><dd>${d}</dd></div>`).join('');$('none').hidden=!!r.length};
+$('q').oninput=gl;gl();
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelector('video').pause();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value;h?.snapshot(()=>['amt','eq','q'].map(i=>[i,v($(i))]));h?.ready(d=>{if(Array.isArray(d))for(const[i,b]of d){const e=$(i);if(e&&e.value!==b){e.value=b;e.dispatchEvent(new Event('input'))}}})</script>
+</body>
+</html>
